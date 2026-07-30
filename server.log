@@ -1,0 +1,50 @@
+server is running on port 8080
+Connected to mongo Db
+SEARCH_QUERY trendin
+SEARCH_RESULTS []
+SEARCH_QUERY rooms
+SEARCH_RESULTS [
+  'Art Deco Apartment in Miami',
+  'Desert Oasis in Dubai',
+  'Beachfront Villa in Greece',
+  'Modern Apartment in Tokyo'
+]
+SEARCH_QUERY room
+SEARCH_RESULTS [
+  'Art Deco Apartment in Miami',
+  'Desert Oasis in Dubai',
+  'Beachfront Villa in Greece',
+  'Modern Apartment in Tokyo'
+]
+SEARCH_QUERY trending
+SEARCH_RESULTS []
+SEARCH_QUERY trendin
+SEARCH_RESULTS []
+SEARCH_QUERY castle
+SEARCH_RESULTS [ 'Historic Brownstone in Boston', 'Historic Castle in Scotland' ]
+SEARCH_QUERY boat
+SEARCH_RESULTS [
+  'Cozy Beachfront Cottage',
+  'Modern Loft in Downtown',
+  'Ski-In/Ski-Out Chalet',
+  'Safari Lodge in the Serengeti',
+  'Beachfront Bungalow in Bali',
+  'Ski Chalet in Aspen',
+  'Forest Camping Ground'
+]
+SEARCH_QUERY noida
+SEARCH_RESULTS []
+SEARCH_QUERY united states
+SEARCH_RESULTS [
+  'Cozy Beachfront Cottage',
+  'Modern Loft in Downtown',
+  'Mountain Retreat',
+  'Secluded Treehouse Getaway',
+  'Rustic Cabin by the Lake',
+  'Luxury Penthouse with City Views',
+  'Historic Brownstone in Boston',
+  'Art Deco Apartment in Miami',
+  'Historic Cottage in Charleston',
+  'Lakefront Cabin in New Hampshire',
+  'Ski Chalet in Aspen'
+]
