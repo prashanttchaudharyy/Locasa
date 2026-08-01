@@ -23,23 +23,42 @@ body {
   background-color: white;
 }
 
-.fa-compass-drafting {
-  color: #fe424d;
-  font-size: 2rem;
+.navbar > .container-fluid {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .nav-search {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.navbar-brand {
+  flex: 0 0 auto;
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-collapse {
+  flex: 1 1 auto !important;
+}
+
+#brand-logo {
+  height: 2.3rem;
+  width: auto;
+  display: block;
 }
 
 .nav-link {
   color: #222222 !important;
   margin: 0 0.5rem !important;
-}
-
-#web-title {
-  color: #fe424d !important;
-  font-size: 1.7rem;
-  margin-left: -0.5rem !important;
-  margin-right: auto !important;
-  padding-left: 0 !important;
-  font-family: "Kaushan Script", cursive;
 }
 
 .navbar-nav {
@@ -62,10 +81,11 @@ body {
 }
 
 .search-btn {
-  background-color: #fe424d;
-  color: #fff;
+  background-color: #fe424d !important;
+  color: #fff !important;
   border-radius: 2rem;
   padding: 0 1rem;
+  border: none !important;
 }
 
 .search-btn:hover,
@@ -112,9 +132,9 @@ body {
     display: none;
   }
 
-  #web-title {
-    font-size: 1.6rem !important;
-  }
+  #brand-logo {
+  height: 1.9rem;
+}
 
   #responsive-registration {
     display: inline;
